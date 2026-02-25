@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/whateveridkscripts/1-/refs/heads/main/1"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/whateveridkscripts/1-/refs/heads/main/2"))()
